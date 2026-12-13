@@ -56,10 +56,11 @@
         <field name="sleep_y" type="char">
             <comment>Y coordinate of the map the player is sent to after sleeping at the inn</comment>
         </field>
-        <field name="alternate_spawn_enabled" type="bool">
+        <field name="alternate_spawn_level" type="char">
             <comment>
-                Flag for an alternate spawn point. If true, the server will use this alternate spawn
-                map, x, and, y based on some other condition.
+                Level from which the alternate spawn point is used. Players at or above this level
+                respawn at the alternate spawn map, x and y instead of the regular spawn point.
+                0 disables the alternate spawn.
 
                 In the official server, this is used to respawn new characters on the noob island
                 until they reach a certain level.
